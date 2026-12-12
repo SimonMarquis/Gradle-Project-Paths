@@ -2,6 +2,8 @@ import org.jetbrains.intellij.platform.gradle.extensions.intellijPlatform
 
 rootProject.name = "Gradle-Project-Paths"
 
+include(":plugin")
+
 pluginManagement {
     plugins {
         id("org.jetbrains.kotlin.jvm") version "2.4.10"
