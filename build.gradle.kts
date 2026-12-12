@@ -9,6 +9,12 @@ plugins {
     id("org.jetbrains.changelog")
 }
 
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
 intellijPlatform {
     pluginConfiguration {
         name = "Gradle Project Paths"
