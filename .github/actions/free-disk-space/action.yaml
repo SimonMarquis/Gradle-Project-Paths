@@ -5,5 +5,4 @@ runs:
   steps:
     - uses: jlumbroso/free-disk-space@v2.0.0
       with:
-        tool-cache: false
         large-packages: false
