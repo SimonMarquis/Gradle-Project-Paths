@@ -20,13 +20,13 @@ val ideTarget = providers.gradleProperty("ideTarget")
     .orElse(IntellijIdea)
 
 dependencies {
-    testImplementation("junit:junit:4.13.2")
+    testImplementation(libs.junit)
     intellijPlatform {
         when (val target = ideTarget.get()) {
             // https://plugins.jetbrains.com/docs/intellij/tools-intellij-platform-gradle-plugin-dependencies-extension.html
-            IntellijIdea -> intellijIdea("2025.2.6.2")
+            IntellijIdea -> intellijIdea(libs.versions.intellijIdea.get())
             // https://plugins.jetbrains.com/docs/intellij/android-studio-releases-list.html
-            AndroidStudio -> androidStudio("2026.1.1.8")
+            AndroidStudio -> androidStudio(libs.versions.androidStudio.get())
             else -> throw GradleException("Unsupported ideTarget: $target")
         }
         testFramework(TestFrameworkType.Platform)
