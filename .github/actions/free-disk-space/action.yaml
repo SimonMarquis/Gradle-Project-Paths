@@ -1,5 +1,5 @@
 name: ♻️ Free Disk Space
-description: Java setup
+description: Free Disk Space through jlumbroso/free-disk-space
 runs:
   using: composite
   steps:
